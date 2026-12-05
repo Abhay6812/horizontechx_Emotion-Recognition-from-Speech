@@ -1,0 +1,6 @@
+{
+  "name": "ProsodyLab — Speech Emotion Recognition",
+  "description": "Acoustic signal processing workbench, AI speech emotion recognition analyzer, and trainable Jupyter Notebook pipeline for CNN, RNN, and LSTM models.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
